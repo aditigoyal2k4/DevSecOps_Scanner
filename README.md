@@ -1,22 +1,22 @@
 # 🛡️ DevSecOps Vulnerability Scanner & AI Advisor
 
-An automated DevSecOps platform that performs multi-engine security scans on public GitHub repositories and provides developer-friendly remediation advice powered by **Google Gemini AI**.
+An automated DevSecOps platform that performs multi-engine security scans on public GitHub repositories and provides developer-friendly remediation advice powered by Google Gemini AI.
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Static Application Security Testing (SAST):** Scans Python codebases for common vulnerabilities using **Bandit**.
 - **Secret & Credential Scanning:** Detects exposed API keys, tokens, and passwords using **Gitleaks**.
 - **Software Composition Analysis (SCA):** Audits dependencies for known CVEs using **Trivy**.
 - **Container Security:** Scans Dockerfiles for misconfigurations and security risks using **Trivy**.
-- **🤖 AI-Powered Remediation:** Generates tailored fix instructions, safe corrected code snippets, and verification steps using Google's Gemini models with automated failover and backoff.
+- **AI-Powered Remediation:** Generates tailored fix instructions, safe corrected code snippets, and verification steps using Google's Gemini models with automated failover and backoff.
 - **Interactive UI & Scan History:** Built with Streamlit — includes metrics overview, severity filtering, search, and 1-click historical scan retrieval.
 - **RESTful API:** Robust FastAPI backend with JWT authentication and PostgreSQL persistence.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```text
 ┌─────────────────────────┐         ┌─────────────────────────┐
@@ -36,7 +36,7 @@ An automated DevSecOps platform that performs multi-engine security scans on pub
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Python 3.10+** (Python 3.11 / 3.12 / 3.14 supported)
 - **PostgreSQL** database server
@@ -48,7 +48,7 @@ An automated DevSecOps platform that performs multi-engine security scans on pub
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 ### 1. Clone the Repository
 ```bash
@@ -89,7 +89,7 @@ PYTHONPATH=. python backend/create_tables.py
 
 ---
 
-## 🏃 Running the Application
+## Running the Application
 
 ### 1. Start the FastAPI Backend
 ```bash
@@ -108,7 +108,7 @@ Open your browser at `http://localhost:8501`.
 
 ---
 
-## 🧪 Running Tests
+## Running Tests
 
 Run the test suite to verify scanners and the AI service:
 ```bash
@@ -124,14 +124,9 @@ PYTHONPATH=. python backend/test_gemini.py
 
 ---
 
-## 🔒 Security Measures
+## Security Measures
 
 - **Secret Redaction:** Redacts credentials and API tokens from findings before sending payloads to LLMs.
 - **Failover & Resilience:** Automatic retry with backoff and graceful fallback across active Gemini models (`gemini-3.5-flash-lite`, `gemini-3.5-flash`, `gemini-3.8-flash`).
 - **Scoped User Access:** JWT-protected scan records ensuring users only access their own scans.
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
