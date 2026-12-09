@@ -1,0 +1,16 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+alembic
+pyjwt
+pwdlib[argon2]
+pydantic-settings
+httpx
+slowapi
+google-genai
+python-dotenv
+bandit
+GitPython
+streamlit

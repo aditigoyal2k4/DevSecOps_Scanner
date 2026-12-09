@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "test-api-key"
+description = "Test API key detection"
+regex = '''AKIA[0-9A-Z]{16}'''
+keywords = ["AKIA"]
