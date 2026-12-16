@@ -164,7 +164,7 @@ def request_ai_advice(finding_id: int):
         res = httpx.post(
             f"{API_URL}/scans/findings/{finding_id}/advice",
             headers=headers,
-            timeout=120
+            timeout=300
         )
         if res.status_code == 200:
             data = res.json()

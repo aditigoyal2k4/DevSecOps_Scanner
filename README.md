@@ -93,16 +93,14 @@ PYTHONPATH=. python backend/create_tables.py
 
 ### 1. Start the FastAPI Backend
 ```bash
-source .venv/bin/activate
-uvicorn backend.main:app --reload --port 8001
+.venv/bin/python -m uvicorn backend.main:app --reload --port 8001
 ```
 The API and OpenAPI interactive documentation will be available at:
 - **API Docs:** `http://127.0.0.1:8001/docs`
 
 ### 2. Start the Streamlit Dashboard (In a new terminal)
 ```bash
-source .venv/bin/activate
-streamlit run frontend/dashboard.py
+.venv/bin/python -m streamlit run frontend/dashboard.py
 ```
 Open your browser at `http://localhost:8501`.
 
