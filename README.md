@@ -52,7 +52,7 @@ An automated DevSecOps platform that performs multi-engine security scans on pub
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/devsecops-scanner.git
+git clone https://github.com/aditigoyal2k4/DevSecOps_Scanner.git
 cd devsecops-scanner
 ```
 
